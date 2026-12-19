@@ -1,13 +1,15 @@
-# VenGuard · landing page
+# VenGuard · one-page landing page
 
-Landing page for **VenGuard**, the automatic leak-protection kit by Team 05 Dibyo Drishty, made for the CUBE 1st Startup Bootcamp.
+One-page MVP landing page for **VenGuard**, made for the CUBE 1st Startup Bootcamp (Team 05 Dibyo Drishty).
+Tagline: **Detect early, stay safe.**
 
-VenGuard is a home kit for LPG families, designed to detect a gas leak, close the gas valve automatically, run the exhaust fan and alert the phone, even when nobody is home.
+Live: https://oasisnextbd.github.io/dibyo_drishty/
+Full website: https://www.venguard.tech · App: https://app.venguard.tech/
 
-## Site
+## Brand used
+Navy `#0B2A4A` · Orange `#E85D0C` · Deep `#07192C` · Sand `#FBF1EA` · White · Safe `#1E9E5A`;
+fonts Inter and Noto Sans Bengali. The logo files in `assets/img/` were cut from the brand-identity
+board; replace them with the original logo files when available.
 
-A static page with no build step: `index.html`, `assets/style.css` and `assets/img/`. It is published with GitHub Pages from the `main` branch.
-
-To preview locally, open `index.html` in a browser.
-
-All business numbers on the page are the team's own estimates from the bootcamp deck and are not yet confirmed.
+## Files
+A static page with no build step: `index.html`, `assets/style.css`, `assets/img/`. It is published with GitHub Pages from `main`.
