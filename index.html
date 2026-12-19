@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VenGuard · Automatic leak-protection kit · Team 05 Dibyo Drishty</title>
+<meta name="description" content="VenGuard is a home kit for LPG families, designed to detect a gas leak, close the gas valve automatically, run an exhaust fan and alert the phone, even when nobody is home. CUBE 1st Startup Bootcamp, Team 05 Dibyo Drishty.">
+<meta property="og:title" content="VenGuard · Detect early, stay safe">
+<meta property="og:description" content="A home kit that detects an LPG leak, shuts off the gas, clears the air and alerts your phone, by itself.">
+<meta property="og:image" content="assets/img/kit.png">
+<meta name="theme-color" content="#F7801E">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="VenGuard home">
+      <span class="brand-mark" aria-hidden="true"></span>VENGUARD
+    </a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav id="menu" class="menu">
+      <a href="#problem">Problem</a>
+      <a href="#solution">Solution</a>
+      <a href="#customer">Customers</a>
+      <a href="#business">Business</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#team">Team</a>
+      <a class="btn btn-sm" href="#contact">Pre-order</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="eyebrow">CUBE 1st Startup Bootcamp · Team 05 Dibyo Drishty</p>
+      <h1>VenGuard</h1>
+      <p class="lead">An automatic leak-protection kit for LPG families. It is designed to <strong>detect a leak, close the gas valve, run the exhaust fan and alert your phone</strong>, even when nobody is home.</p>
+      <p class="bn" lang="bn">আগে টের পান, নিরাপদ থাকুন।</p>
+      <div class="cta-row">
+        <a class="btn" href="#contact">Register pre-order interest</a>
+        <a class="btn btn-ghost" href="#solution">See how it works</a>
+      </div>
+      <ul class="hero-stats">
+        <li><b>23<span>/25</span></b> top score of our 3 ideas</li>
+        <li><b>25<span> of 30</span></b> people we interviewed asked where to buy</li>
+        <li><b>US$1,000</b> won at the Idea Competition (ICE Center, DU × KOICA)</li>
+      </ul>
+    </div>
+    <div class="hero-art">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <img src="assets/img/kit.png" width="532" height="413" alt="The VenGuard prototype: the detector unit, the ventilation relay box and the smart solenoid valve">
+      <span class="tag t1">Detector · the brain</span>
+      <span class="tag t2">Ventilation relay</span>
+      <span class="tag t3">Smart solenoid valve</span>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section id="problem" class="section">
+  <div class="wrap">
+    <p class="kicker">01 · The problem</p>
+    <h2>A gas leak goes unnoticed until it ignites</h2>
+    <p class="sub">Families in Dhaka apartment buildings who cook with LPG cylinders risk fires, serious injuries and deaths when a leak goes unnoticed, especially while everyone is asleep or out.</p>
+
+    <div class="problem-grid">
+      <div class="problem-cards">
+        <article class="card">
+          <h3>Who</h3>
+          <p>Families in Dhaka apartment buildings who cook with LPG cylinders.</p>
+        </article>
+        <article class="card">
+          <h3>When</h3>
+          <p>During everyday cooking, and when a valve, hose or burner knob is left not fully shut, especially while everyone is asleep or out.</p>
+        </article>
+        <article class="card">
+          <h3>Why it happens</h3>
+          <p>A leak goes unnoticed until gas builds up and a spark or flame ignites it. Shutting off the gas is a manual step that depends on a person being there, and a basic alarm only helps if someone hears it.</p>
+        </article>
+        <article class="card">
+          <h3>What is lost</h3>
+          <p>Lives and serious injuries. At Bailey Road, a leaking cylinder helped spread a fire that killed 46 people.</p>
+        </article>
+      </div>
+      <figure class="problem-photo">
+        <img src="assets/img/leak.jpg" width="900" height="1349" alt="Soap bubbles showing gas leaking at an LPG regulator joint" loading="lazy">
+      </figure>
+    </div>
+
+    <div class="stat-band">
+      <div><b>1,603</b><span>gas fires in Bangladesh in 2025, up 32% on 2024</span></div>
+      <div><b>17%</b><span>of people in a Dhaka study tested for leaks with soapy water</span></div>
+      <div><b>46</b><span>people killed in the Bailey Road fire</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section id="solution" class="section alt">
+  <div class="wrap">
+    <p class="kicker">02 · The solution</p>
+    <h2>A circuit breaker for kitchen gas</h2>
+    <p class="sub">VenGuard works in four stages, on its own, whether or not anyone is home. The valve stays shut, even without power, until someone presses its manual reopen switch.</p>
+
+    <ol class="stages">
+      <li class="stage">
+        <div class="stage-img dark"><img src="assets/img/dash-kitchen.png" width="572" height="244" alt="VenGuard dashboard card: Main Kitchen, normal, gas 62 PPM, smoke 11.4%" loading="lazy"></div>
+        <span class="num">1</span>
+        <h3>Detect</h3>
+        <p>The detector senses leaking LPG and natural gas, around the clock, before a person would notice.</p>
+      </li>
+      <li class="stage">
+        <div class="stage-img"><img src="assets/img/valve.png" width="234" height="298" alt="VenGuard smart solenoid valve" loading="lazy"></div>
+        <span class="num">2</span>
+        <h3>Shut</h3>
+        <p>An automatic valve isolates the gas on the line, with no one needed to turn a knob.</p>
+      </li>
+      <li class="stage">
+        <div class="stage-img"><img src="assets/img/relay.png" width="494" height="333" alt="VenGuard ventilation relay box" loading="lazy"></div>
+        <span class="num">3</span>
+        <h3>Vent</h3>
+        <p>A relay switches on the exhaust fan to clear the gas from the air.</p>
+      </li>
+      <li class="stage">
+        <div class="stage-img dark"><img src="assets/img/dash-panel.png" width="783" height="298" alt="VENGuard Control Panel: system normal, gas 60 PPM, smoke 10.8%, alert clear" loading="lazy"></div>
+        <span class="num">4</span>
+        <h3>Alert</h3>
+        <p>With the Connected plan, the app alerts the family's phone and shows live readings on Android and the web.</p>
+      </li>
+    </ol>
+
+    <div class="compare">
+      <h3>Why VenGuard and not what people use today</h3>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th scope="col"></th><th scope="col">Detects a slow leak</th><th scope="col">Shuts the gas by itself</th><th scope="col">Clears the air</th><th scope="col">Works when nobody is home</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Smelling for gas, turning off by hand</th><td class="no">Only if someone smells it</td><td class="no">No</td><td class="no">No</td><td class="no">No</td></tr>
+            <tr><th scope="row">Plug-in alarm that only beeps</th><td class="yes">Yes</td><td class="no">No</td><td class="no">No</td><td class="no">Only if someone hears it</td></tr>
+            <tr><th scope="row">Mechanical excess-flow valve</th><td class="no">No, reacts only to excess flow or pressure</td><td class="yes">Yes, on excess flow</td><td class="no">No</td><td class="yes">Yes</td></tr>
+            <tr class="us"><th scope="row">VenGuard kit</th><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes, designed to work without internet or mains power</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="moat">
+        <li><b>Our own valve design</b>Patent filing being prepared</li>
+        <li><b>Battery powered (3V)</b>Independent of mains electricity</li>
+        <li><b>No continuous energy draw</b>The valve uses power only at shut-off</li>
+        <li><b>Designed in Bangladesh</b>By our engineering team, with local installers and Bangla support</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CUSTOMER -->
+<section id="customer" class="section">
+  <div class="wrap">
+    <p class="kicker">03 · Our customer</p>
+    <h2>Built for the family that checks the kitchen twice</h2>
+
+    <div class="persona">
+      <div class="persona-card">
+        <p class="persona-tag">Core customer</p>
+        <h3>Nasrin Akter, 38</h3>
+        <p>A mother in a rented flat in Mirpur, Dhaka, who cooks three meals a day on an LPG cylinder in a small, closed kitchen. On workdays her husband and children are out, and often only her elderly mother-in-law is at home.</p>
+        <blockquote>“I think I turned it off, but let me go check the kitchen once more.”</blockquote>
+        <dl>
+          <div><dt>Wants</dt><dd>To cook without fear and be sure the gas is truly off when the house is asleep or empty.</dd></div>
+          <div><dt>Today</dt><dd>Trusts her nose and turns off the cylinder or regulator by hand.</dd></div>
+          <div><dt>Hesitates</dt><dd>Price, and whether it will work in a power cut or when nobody is home.</dd></div>
+        </dl>
+      </div>
+
+      <div class="journey">
+        <h3>Her journey, and where we meet her</h3>
+        <ol>
+          <li><b>Daily worry</b><span>Never fully sure; gets up at night to check again.</span></li>
+          <li><b>A scare</b><span>The fear is real, but she doesn't know what to do about it.</span></li>
+          <li class="hot"><b>Looking for a solution</b><span>Finds only beeping alarms, costly imported systems that need a mechanic, or regulators. <em>This is where we reach her</em>: Facebook videos in Bangla and dealers at LPG cylinder shops, showing a real leak → valve closes → fan starts.</span></li>
+          <li><b>Deciding</b><span>Needs to know exactly what she gets for the price.</span></li>
+          <li><b>Buying and installing</b><span>Installed and tested; she goes to sleep without checking the kitchen again.</span></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="evidence">
+      <div class="ev">
+        <b>6</b>
+        <p>people interviewed in depth (18 Dec 2026). 3 of 6 have already paid for something to make their home safer, such as a water filter or a mechanical gas valve.</p>
+      </div>
+      <div class="ev">
+        <b>25 of 30</b>
+        <p>people we spoke to earlier asked where they could buy VenGuard.</p>
+      </div>
+      <div class="ev">
+        <b>NG homes too</b>
+        <p>One interviewee said the flame sometimes goes out at low pressure while gas keeps flowing, and nobody notices.</p>
+      </div>
+    </div>
+
+    <div class="ideas">
+      <h3>How we chose the idea · team score, 25 max</h3>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th scope="col">Idea</th><th scope="col">Fits the problem</th><th scope="col">Is it new</th><th scope="col">Is it concrete</th><th scope="col">Can we try it</th><th scope="col">How much it helps</th><th scope="col">Total</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">A · Sensor-triggered gas shut-off valve</th><td>4</td><td>3</td><td>3</td><td>4</td><td>4</td><td>18</td></tr>
+            <tr><th scope="row">B · Leak-check guide and reminder app</th><td>3</td><td>4</td><td>2</td><td>4</td><td>4</td><td>17</td></tr>
+            <tr class="us"><th scope="row">C · VenGuard automatic leak-protection kit</th><td>5</td><td>4</td><td>5</td><td>4</td><td>5</td><td><b>23</b></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BUSINESS -->
+<section id="business" class="section alt">
+  <div class="wrap">
+    <p class="kicker">04 · Business model</p>
+    <h2>Each sale brings in BDT 3,500 and leaves BDT 1,650</h2>
+    <p class="sub">The family pays once for the installed kit, then a small yearly fee for the Connected plan. <span class="note">All numbers are team estimates and not yet confirmed.</span></p>
+
+    <div class="pricing">
+      <article class="price main">
+        <p class="price-tag">VenGuard Kit, installed</p>
+        <p class="price-num"><span>BDT</span> 3,500</p>
+        <p class="price-per">one time</p>
+        <ul>
+          <li>Gas detector, automatic valve and ventilation relay</li>
+          <li>Installed in your kitchen</li>
+          <li>BDT 500 refundable deposit at pre-order</li>
+        </ul>
+        <a class="btn" href="#contact">Register interest</a>
+      </article>
+      <article class="price">
+        <p class="price-tag">Connected plan</p>
+        <p class="price-num"><span>BDT</span> 550</p>
+        <p class="price-per">per year</p>
+        <ul>
+          <li>Phone alerts when a leak is detected</li>
+          <li>Live dashboard on Android and the web</li>
+        </ul>
+      </article>
+      <article class="split">
+        <h3>Where BDT 3,500 per sale goes</h3>
+        <div class="bar" role="img" aria-label="Detector and relay 1,300 taka, gas shut-off valve 450 taka, overhead 100 taka, left over 1,650 taka">
+          <span style="--w:37.1%" class="b1"></span><span style="--w:12.9%" class="b2"></span><span style="--w:2.9%" class="b3"></span><span style="--w:47.1%" class="b4"></span>
+        </div>
+        <ul class="legend">
+          <li><i class="b1"></i>Detector and relay <b>1,300</b></li>
+          <li><i class="b2"></i>Gas shut-off valve <b>450</b></li>
+          <li><i class="b3"></i>Overhead <b>100</b></li>
+          <li><i class="b4"></i>Left over <b>1,650</b></li>
+        </ul>
+        <div class="mini-stats">
+          <div><b>BDT 52,000</b><span>monthly costs (rent, phone/web, ads, demo/travel)</span></div>
+          <div><b>~32 kits</b><span>a month to break even, about 1.5 sales a day</span></div>
+        </div>
+      </article>
+    </div>
+
+    <div class="scenarios">
+      <h3>12-month outlook · monthly profit = sales × BDT 1,650 − BDT 52,000</h3>
+      <div class="scen-grid">
+        <div class="scen"><p>Conservative</p><b>Month 6</b><span>break-even · 10 sales, +5 a month · +BDT 55.3K in month 12</span></div>
+        <div class="scen"><p>Base</p><b>Month 3</b><span>break-even · 20 sales, +10 a month · +BDT 162.5K in month 12</span></div>
+        <div class="scen"><p>Optimistic</p><b>Month 1</b><span>break-even · 40 sales, +20 a month · +BDT 377K in month 12</span></div>
+      </div>
+    </div>
+
+    <div class="experiments">
+      <h3>What we are testing next</h3>
+      <div class="exp-grid">
+        <article class="exp">
+          <p class="exp-k">Experiment 1 · Does it work every time? <span>2 weeks</span></p>
+          <p>Run the full loop 50 times on the bench (leak → detector → valve closes → fan starts → alert), including runs with the mains power off, with no false alarm during 2 hours of cooking fumes.</p>
+        </article>
+        <article class="exp">
+          <p class="exp-k">Experiment 2 · Will families pay? <span>1 month</span></p>
+          <p>At least 5 of 23 interested families pay a refundable BDT 500 deposit for the BDT 3,500 kit after seeing a live demo.</p>
+        </article>
+        <article class="exp">
+          <p class="exp-k">Experiment 3 · Can we certify it? <span>2 weeks</span></p>
+          <p>SGS Bangladesh replies in writing with a quote and a test-report time of 3 months or less, without changes to the valve design.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section id="roadmap" class="section">
+  <div class="wrap">
+    <p class="kicker">05 · Roadmap</p>
+    <h2>From a Dhaka kitchen to regional markets</h2>
+    <ol class="timeline">
+      <li><time>August 2026</time><h3>VenGuard MVP launch</h3><p>First deployment for households and restaurants through online and retail channels.</p></li>
+      <li><time>Late 2026</time><h3>Regulatory &amp; BERC realignment</h3><p>A national safety awareness campaign backed by alumni networks.</p></li>
+      <li><time>December 2026</time><h3>Fire Service integration</h3><p>An automated telemetry pipeline sending emergency alerts straight to local stations.</p></li>
+      <li><time>Early 2027</time><h3>Real estate MoUs</h3><p>Supply agreements with property developers for built-in installation.</p></li>
+      <li><time>Mid 2027</time><h3>International expansion</h3><p>Into high-density regional LPG cylinder markets: India, Nepal and Brazil.</p></li>
+      <li><time>Late 2027</time><h3>Next-gen solenoid valve</h3><p>A custom ultra-low-energy valve configuration for industrial valve sectors.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- RECOGNITION -->
+<section id="recognition" class="section alt">
+  <div class="wrap">
+    <p class="kicker">06 · Recognition</p>
+    <h2>Seen in the news, backed by an award</h2>
+    <div class="press">
+      <figure class="press-main">
+        <img src="assets/img/award-koica.jpg" width="748" height="355" alt="Team Dibyo Drishty receiving the Idea Competition prize cheque on stage, with KOICA Bangladesh" loading="lazy">
+        <figcaption>Secured <b>US$1,000</b> at the Idea Competition selection round arranged by the ICE Center, University of Dhaka, in collaboration with KOICA Bangladesh.</figcaption>
+      </figure>
+      <figure><img src="assets/img/press-buet.jpg" width="640" height="514" alt="News card: Detecting Danger Before Disaster, BUET Students' VenGuard" loading="lazy"><figcaption>“Detecting Danger Before Disaster: BUET Students' VenGuard”</figcaption></figure>
+      <figure><img src="assets/img/press-samakal.jpg" width="615" height="768" alt="Samakal article, 8 August 2026, about BUET students' VenGuard" loading="lazy"><figcaption lang="bn">সমকাল · গ্যাস দুর্ঘটনা রুখতে বুয়েট শিক্ষার্থীদের ‘ভ্যানগার্ড’</figcaption></figure>
+      <figure><img src="assets/img/press-bangla.jpg" width="512" height="640" alt="News card in Bangla about VenGuard, a wireless ecosystem built by BUET students" loading="lazy"><figcaption lang="bn">মানুষের উপস্থিতি ছাড়াই কাজ করবে এই ওয়্যারলেস ইকোসিস্টেম</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team" class="section">
+  <div class="wrap">
+    <p class="kicker">07 · Team Dibyo Drishty</p>
+    <h2>The third eye for your kitchen</h2>
+    <p class="sub">Chemical engineers from BUET who turned a kitchen worry into a working prototype. Our goal in the bootcamp: secure pre-order money from at least 100 customers in our first steps into the market.</p>
+    <div class="team">
+      <article class="person"><div class="ph"><img src="assets/img/omayer.png" width="319" height="485" alt="Mohammad Omayer Ahamed" loading="lazy"></div><h3>Mohammad Omayer Ahamed</h3><p class="role">Founder · CEO</p><p>Leadership, communication, product and safety testing.</p></article>
+      <article class="person"><div class="ph"><img src="assets/img/sadat.png" width="278" height="453" alt="M Sadat Rahman" loading="lazy"></div><h3>M Sadat Rahman</h3><p class="role">Co-founder · CMO</p><p>Marketing, sales, promotion and design; our lead presenter.</p></article>
+      <article class="person"><div class="ph"><img src="assets/img/tasnim.png" width="214" height="507" alt="Tasnim Al Hossain" loading="lazy"></div><h3>Tasnim Al Hossain</h3><p class="role">Co-founder · CTO</p><p>Technical research and development; turning ideas into prototypes.</p></article>
+      <article class="person"><div class="ph"><img src="assets/img/kajim.png" width="281" height="520" alt="Kajim Al Shahriar" loading="lazy"></div><h3>Kajim Al Shahriar</h3><p class="role">Co-founder</p><p>3D modelling, simulation and testing.</p></article>
+    </div>
+
+    <h3 class="adv-title">Our advisors</h3>
+    <div class="advisors">
+      <article class="advisor"><img src="assets/img/advisor-ali.png" width="427" height="520" alt="Dr. Md. Ali Ahammad Shoukat Choudhury" loading="lazy"><div><h4>Dr. Md. Ali Ahammad Shoukat Choudhury</h4><p>Professor, Department of Chemical Engineering, BUET</p></div></article>
+      <article class="advisor"><img src="assets/img/advisor-anamul.png" width="264" height="291" alt="Md Anamul Hauque Bhuiyan" loading="lazy"><div><h4>Md Anamul Hauque Bhuiyan</h4><p>DGM, PCD, Titas Gas T&amp;D Co. Ltd</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section cta">
+  <div class="wrap cta-in">
+    <div>
+      <p class="quote">“Protecting lives before danger strikes”</p>
+      <h2>Want VenGuard in your kitchen?</h2>
+      <p>We are taking pre-order interest from LPG families in Dhaka. Tell us where you live and how you cook, and we will reach out about the BDT 500 refundable deposit.</p>
+      <div class="cta-row">
+        <a class="btn btn-light" href="mailto:oasisnextbd@gmail.com?subject=VenGuard%20pre-order%20interest">Email us to pre-order</a>
+        <a class="btn btn-outline-light" href="tel:+8801795241547">Call 01795241547</a>
+      </div>
+      <p class="sdg">Through VenGuard we contribute to UN Sustainable Development Goals <b>9</b> Industry, innovation and infrastructure · <b>11</b> Sustainable cities and communities · <b>12</b> Responsible consumption and production.</p>
+    </div>
+    <figure class="cta-photo">
+      <img src="assets/img/team-fair.jpg" width="643" height="240" alt="Team Dibyo Drishty with the VenGuard kit at an innovation fair" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <details>
+      <summary>Sources</summary>
+      <ol>
+        <li>Fire Service Headquarters, via Dhaka Tribune (2023). <a href="https://www.dhakatribune.com/bangladesh/dhaka/308304/who-is-to-blame-for-28-109-fires-in-2022-23" rel="noopener">Who is to blame for 28,109 fires in 2022-23?</a></li>
+        <li>bdnews24.com (2024). <a href="https://bdnews24.com/bangladesh/c224c27c2bb9" rel="noopener">Over 27,000 fire incidents nationwide in a single year.</a></li>
+        <li>Customer interviews, idea scoring and revenue estimates: Team 05 Dibyo Drishty, CUBE 1st Startup Bootcamp, December 2026. Numbers are team estimates, not yet confirmed.</li>
+      </ol>
+    </details>
+    <p>© 2026 VenGuard · Team 05 Dibyo Drishty · CUBE 1st Startup Bootcamp</p>
+  </div>
+</footer>
+
+<script>
+  const t=document.querySelector('.nav-toggle'),m=document.getElementById('menu');
+  t.addEventListener('click',()=>{const o=m.classList.toggle('open');t.setAttribute('aria-expanded',o)});
+  m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{m.classList.remove('open');t.setAttribute('aria-expanded','false')}));
+</script>
+</body>
+</html>
